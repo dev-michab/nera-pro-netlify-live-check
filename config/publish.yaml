@@ -1,0 +1,4 @@
+target: netlify
+repository: dev-michab/nera-pro-netlify-live-check
+netlify:
+  site_id: 331fbc1e-fde6-4173-b777-ef8ae7445882

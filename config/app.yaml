@@ -32,3 +32,4 @@ translations:
         # and the text shown when a query matches nothing
         Search: Search
         No results: No results
+origin: https://nera-pro-netlify-live-check.netlify.app
